@@ -13,4 +13,10 @@
     <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.0" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Compile Remove="University_Test\**" />
+    <EmbeddedResource Remove="University_Test\**" />
+    <None Remove="University_Test\**" />
+  </ItemGroup>
+
 </Project>
